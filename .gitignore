@@ -1,0 +1,9 @@
+medicalEnv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.vscode/
+*.mp4
+*.avi
+models/hand_landmarker.task

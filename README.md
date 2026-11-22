@@ -1,0 +1,88 @@
+# Vision-Guided Robotic Hand Rehabilitation System
+
+## Project Overview
+
+The Vision-Guided Robotic Hand Rehabilitation System is a computer vision-based project designed to monitor hand movements and analyze finger joint movements using a webcam.
+
+The system uses Python, OpenCV, and MediaPipe to detect hand landmarks, calculate joint angles, measure Range of Motion (ROM), and monitor rehabilitation exercises.
+
+## Features
+
+- Real-time hand tracking
+- Left and right hand detection
+- Finger joint angle measurement (MCP, PIP, DIP)
+- Thumb joint angle analysis
+- Range of Motion (ROM) measurement
+- Finger extension and flexion repetition counting
+- Thumb-to-finger pinch sequence tracking
+- Finger abduction and adduction monitoring
+- Movement speed and consistency analysis
+- Real-time exercise monitoring dashboard
+
+## Technologies Used
+
+- Python
+- OpenCV
+- MediaPipe
+- NumPy
+
+## Project Structure
+
+```text
+Vision_Guided_Robotic_Rehabilitation/
+│
+├── main.py
+├── models/
+│   ├── hand_landmarker.task
+│   └── haarcascade_frontalface_default.xml
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
+
+## Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/Jayasri-robotics/vision-guided-robotic-hand-rehabilitation.git
+```
+
+2. Navigate to the project folder:
+
+```bash
+cd vision-guided-robotic-hand-rehabilitation
+```
+
+3. Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+4. Run the application:
+
+```bash
+python main.py
+```
+
+## Controls
+
+- `Q` – Quit the application
+- `R` – Reset exercise counters
+
+## Project Status
+
+Academic prototype – Under development.
+
+## Disclaimer
+
+This project is developed for educational and research purposes. It is not a clinically validated medical device.
+
+## Author
+
+**Jayasri**
+
+Robotics and Automation Engineering Student
+
+GitHub: https://github.com/Jayasri-robotics
