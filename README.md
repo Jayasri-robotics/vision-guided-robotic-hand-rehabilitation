@@ -91,7 +91,3 @@ GitHub: https://github.com/Jayasri-robotics
 
 ![Hand tracking dashboard](docs/dashboard.jpeg)
 
-## Dashboard Preview
-
-![Hand tracking dashboard](docs/dashboard.jpeg)
-
