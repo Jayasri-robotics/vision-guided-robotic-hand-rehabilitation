@@ -1,4 +1,4 @@
-# Vision-Guided Robotic Hand Rehabilitation System
+﻿# Vision-Guided Robotic Hand Rehabilitation System
 
 ## Project Overview
 
@@ -30,14 +30,14 @@ The system uses Python, OpenCV, and MediaPipe to detect hand landmarks, calculat
 
 ```text
 Vision_Guided_Robotic_Rehabilitation/
-│
-├── main.py
-├── models/
-│   ├── hand_landmarker.task
-│   └── haarcascade_frontalface_default.xml
-├── requirements.txt
-├── README.md
-└── .gitignore
+â”‚
+â”œâ”€â”€ main.py
+â”œâ”€â”€ models/
+â”‚   â”œâ”€â”€ hand_landmarker.task
+â”‚   â””â”€â”€ haarcascade_frontalface_default.xml
+â”œâ”€â”€ requirements.txt
+â”œâ”€â”€ README.md
+â””â”€â”€ .gitignore
 ```
 
 ## Installation
@@ -68,12 +68,12 @@ python main.py
 
 ## Controls
 
-- `Q` – Quit the application
-- `R` – Reset exercise counters
+- `Q` â€“ Quit the application
+- `R` â€“ Reset exercise counters
 
 ## Project Status
 
-Academic prototype – Under development.
+Academic prototype â€“ Under development.
 
 ## Disclaimer
 
@@ -86,3 +86,12 @@ This project is developed for educational and research purposes. It is not a cli
 Robotics and Automation Engineering Student
 
 GitHub: https://github.com/Jayasri-robotics
+
+## Dashboard Preview
+
+![Hand tracking dashboard](docs/dashboard.jpeg)
+
+## Dashboard Preview
+
+![Hand tracking dashboard](docs/dashboard.jpeg)
+
