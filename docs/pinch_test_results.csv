@@ -1,0 +1,9 @@
+﻿trial,speed,hand,thumb_to_index,thumb_to_middle,thumb_to_ring,thumb_to_little
+1,Fast,Left,5,5,5,5
+1,Fast,Right,5,5,5,4
+2,Fast,Left,5,4,5,5
+2,Fast,Right,5,5,5,5
+3,Slow,Left,5,5,5,5
+3,Slow,Right,5,5,5,5
+4,Slow,Left,5,5,5,5
+4,Slow,Right,5,5,5,5

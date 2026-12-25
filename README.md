@@ -1,4 +1,4 @@
-﻿# Vision-Guided Robotic Hand Rehabilitation System
+# Vision-Guided Robotic Hand Rehabilitation System
 
 ## Project Overview
 
@@ -155,5 +155,18 @@ GitHub: https://github.com/Jayasri-robotics
 
 ![Dashboard screenshot 4](docs/ss4.png)
 
+## Pinch Counting Test Results
 
+Four trials were performed using both hands, with five pinches per finger per hand in each trial.
 
+| Trial | Speed | Manual count | Dashboard count |
+|---|---|---:|---:|
+| 1 | Fast | 40 | 39 |
+| 2 | Fast | 40 | 39 |
+| 3 | Slow | 40 | 40 |
+| 4 | Slow | 40 | 40 |
+| Total | | 160 | 158 |
+
+The dashboard recorded 158 of 160 manually counted pinches (98.75% count agreement). Both missed counts occurred during fast trials. This is a small prototype test, not clinical validation or overall model accuracy.
+
+Raw results: [Pinch test CSV](docs/pinch_test_results.csv)
