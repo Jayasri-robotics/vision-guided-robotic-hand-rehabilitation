@@ -76,10 +76,10 @@ Both counts matched the manual count in this trial. Further testing across diffe
 
 ## Technologies Used
 
-- Python
-- OpenCV
-- MediaPipe
-- NumPy
+- **Python** – Application logic and exercise tracking
+- **OpenCV** – Webcam input and real-time dashboard rendering
+- **MediaPipe** – Hand landmark detection
+- **NumPy** – Numerical calculations and landmark processing
 
 ## Project Structure
 
