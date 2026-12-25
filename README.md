@@ -89,6 +89,15 @@ GitHub: https://github.com/Jayasri-robotics
 
 ## Dashboard Preview
 
-![Hand tracking dashboard](docs/dashboard.jpeg)
+### Screenshot 1
 
+![Screenshot 1](docs/WhatsApp%20Image%202026-12-24%20at%2010.21.30%20PM.jpeg)
+
+### Screenshot 2
+
+![Screenshot 2](docs/WhatsApp%20Image%202026-12-24%20at%2010.22.52%20PM.jpeg)
+
+### Screenshot 3
+
+![Screenshot 3](docs/WhatsApp%20Image%202026-12-24%20at%2010.24.42%20PM%20%281%29.jpeg)
 
