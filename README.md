@@ -141,16 +141,11 @@ GitHub: https://github.com/Jayasri-robotics
 
 ## Dashboard Preview
 
-### Screenshot 1
-![Screenshot 1](docs/WhatsApp%20Image%202026-12-24%20at%2010.21.30%20PM.jpeg)
+![Dashboard screenshot 1](docs/ss1.png)
 
-### Screenshot 2
-![Screenshot 2](docs/WhatsApp%20Image%202026-12-24%20at%2010.22.52%20PM.jpeg)
+![Dashboard screenshot 2](docs/ss2.png)
 
-### Screenshot 3
-![Screenshot 3](docs/WhatsApp%20Image%202026-12-24%20at%2010.24.42%20PM%20%281%29.jpeg)
+![Dashboard screenshot 3](docs/ss3.png)
 
-### Screenshot 4
-![Screenshot 4](docs/dashboard.jpeg)
-
+![Dashboard screenshot 4](docs/ss4.png)
 
