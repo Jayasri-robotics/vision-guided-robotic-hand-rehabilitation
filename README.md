@@ -184,3 +184,5 @@ Four trials were performed using both hands, with five pinches per finger per ha
 The dashboard recorded 158 of 160 manually counted pinches (98.75% count agreement). Both missed counts occurred during fast trials. This is a small prototype test, not clinical validation or overall model accuracy.
 
 Raw results: [Pinch test CSV](docs/pinch_test_results.csv)
+
+In trial 4, movements were very slow and performed close to the camera. The dashboard counted all 40 pinches in that trial.
