@@ -112,7 +112,13 @@ cd vision-guided-robotic-hand-rehabilitation
 pip install -r requirements.txt
 ```
 
-4. Run the application:
+4. Download the hand tracking model:
+
+Download [hand_landmarker.task](https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task) from MediaPipe and place it at:
+
+`models/hand_landmarker.task`
+
+5. Run the application:
 
 ```bash
 python main.py
