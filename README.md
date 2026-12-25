@@ -155,6 +155,20 @@ GitHub: https://github.com/Jayasri-robotics
 
 ![Dashboard screenshot 4](docs/ss4.png)
 
+## Open-Close Rep Counting Test Results
+
+Three trials were performed, with 10 manually counted open-close cycles per trial.
+
+| Trial | Manual count | Dashboard count |
+|---|---:|---:|
+| 1 | 10 | 10 |
+| 2 | 10 | 10 |
+| 3 | 10 | 10 |
+
+Total: 30 manual cycles, 30 dashboard cycles (100% count agreement in these three trials).
+
+Raw results: [Rep test CSV](docs/rep_test_results.csv)
+
 ## Pinch Counting Test Results
 
 Four trials were performed using both hands, with five pinches per finger per hand in each trial.
