@@ -1,4 +1,4 @@
-# Vision-Guided Robotic Hand Rehabilitation System
+﻿# Vision-Guided Robotic Hand Rehabilitation System
 
 ## Project Overview
 
@@ -126,16 +126,28 @@ python main.py
 
 ## Controls
 
-- `Q` - Quit the application
-- `R` - Reset exercise counters
+- `Q` - Quit the application.
+- `R` - Reset exercise repetition counters.
 
 ## Project Status
 
-Academic prototype - Under development.
+**Academic prototype — functional and under development.**
+
+The current version supports bilateral hand tracking, joint angle and
+range-of-motion estimation, and repetition counting for open–close
+and thumb-to-finger pinch exercises.
+
+Initial manual tests have been completed. Future work includes testing
+under varied camera distances, lighting conditions, and movement speeds,
+as well as exploring integration with a physical rehabilitation mechanism.
 
 ## Disclaimer
 
-This project is developed for educational and research purposes. It is not a clinically validated medical device.
+This project is intended for educational and research purposes.
+The measurements and repetition counts are derived from camera-based
+hand tracking and have not been clinically validated. The prototype
+is not a medical device and should not be used for diagnosis,
+treatment decisions, or unsupervised rehabilitation.
 
 ## Author
 
