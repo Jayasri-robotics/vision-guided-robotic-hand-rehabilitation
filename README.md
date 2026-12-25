@@ -65,12 +65,12 @@ python main.py
 
 ## Controls
 
-- `Q` â€“ Quit the application
-- `R` â€“ Reset exercise counters
+- `Q` - Quit the application
+- `R` - Reset exercise counters
 
 ## Project Status
 
-Academic prototype â€“ Under development.
+Academic prototype - Under development.
 
 ## Disclaimer
 
