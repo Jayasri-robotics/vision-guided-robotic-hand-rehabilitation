@@ -1,10 +1,65 @@
-# Vision-Guided Robotic Hand Rehabilitation System
+﻿# Vision-Guided Robotic Hand Rehabilitation System
 
 ## Project Overview
 
-The Vision-Guided Robotic Hand Rehabilitation System is a computer vision-based project designed to monitor hand movements and analyze finger joint movements using a webcam.
+This project explores a computer vision-based approach to monitoring hand rehabilitation exercises in real time. It aims to provide quantitative feedback on hand movements through camera-based tracking, joint angle estimation, and exercise performance analysis.
 
-The system uses Python, OpenCV, and MediaPipe to detect hand landmarks, calculate joint angles, measure Range of Motion (ROM), and monitor rehabilitation exercises.
+The system uses Python, OpenCV, and MediaPipe to detect hand landmarks and estimate finger joint angles. It supports finger extension, fist flexion, and thumb-index pinch exercises, with a dashboard for monitoring repetition counts, movement speed, range of motion, and movement consistency.
+
+Developed as an academic prototype, the project focuses on integrating vision-based sensing with rehabilitation exercise monitoring. It provides a foundation for future research in intelligent assistive robotics, including the potential integration of physical rehabilitation mechanisms and adaptive feedback systems.
+
+The current implementation is a software-based monitoring prototype and has not been clinically validated.
+
+## System Architecture
+
+The prototype follows a camera-based processing pipeline to monitor hand rehabilitation exercises in real time.
+
+```text
+Live Camera Input
+       |
+       v
+Hand Landmark Detection (MediaPipe)
+       |
+       v
+Finger Joint Angle Estimation
+       |
+       v
+Exercise State and Repetition Tracking
+       |
+       v
+Movement Metrics and Dashboard
+```
+
+The vision pipeline converts detected hand landmarks into joint angle estimates. Exercise tracking uses these estimates to monitor movement during finger extension, fist flexion, and thumb-index pinch exercises. The dashboard presents exercise metrics for review.
+
+## Methodology
+
+### 1. Camera input and hand tracking
+
+The application captures live camera frames using OpenCV and processes them with the MediaPipe Hand Landmarker in video mode. It supports tracking up to two hands and maintains separate tracking states for the left and right hands.
+
+### 2. Landmark processing and joint angles
+
+Detected landmarks are smoothed before joint angles are calculated from sets of three landmarks. The application tracks minimum and maximum joint angles to estimate the observed range of motion (ROM). A deadband reduces small angle changes, and the left-hand angle pipeline additionally uses median filtering and adaptive smoothing.
+
+### 3. Exercise recognition and repetition counting
+
+The system identifies open, partial, and closed hand states and confirms state changes across multiple frames. Finger extension and fist flexion repetitions are counted from confirmed transitions. Thumb-to-finger pinch tracking uses separate close and release thresholds, frame confirmation, and a cooldown. Finger abduction and adduction are tracked using a filtered finger-spread ratio and distinct transition thresholds.
+
+### 4. Movement metrics and visualization
+
+The dashboard displays per-hand joint angles, observed ROM, exercise repetitions, and movement timing. Opening and closing times are used to calculate cycle duration when valid timing data is available. These are prototype measurements derived from camera observations, not clinically validated assessments.
+
+## Testing and Results
+
+An initial bilateral hand test was performed using 10 simultaneous open–close cycles. The dashboard displayed separate repetition counts for each hand.
+
+| Hand | Manual count | Dashboard count |
+| --- | ---: | ---: |
+| Left | 10 | 10 |
+| Right | 10 | 10 |
+
+Both counts matched the manual count in this trial. Further testing across different lighting conditions, hand positions, and repeated trials is needed to assess reliability.
 
 ## Features
 
