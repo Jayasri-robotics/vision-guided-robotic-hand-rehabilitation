@@ -186,3 +186,10 @@ The dashboard recorded 158 of 160 manually counted pinches (98.75% count agreeme
 Raw results: [Pinch test CSV](docs/pinch_test_results.csv)
 
 In trial 4, movements were very slow and performed close to the camera. The dashboard counted all 40 pinches in that trial.
+
+## Results and Limitations
+
+The prototype demonstrated separate repetition counting for both hands during the bilateral open-close test. Across four pinch trials, the dashboard recorded 158 of 160 manually counted repetitions (98.75% count agreement).
+
+Both missed counts occurred in fast trials. The two slow trials each recorded 40 out of 40 pinches. Speed and camera distance were not independently controlled, so the cause of missed counts remains uncertain. Further testing across lighting conditions, hand positions, speeds, and distances is needed. This prototype has not been clinically validated.
+
